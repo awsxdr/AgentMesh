@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="AgentMesh.Core/AgentMesh.Core.csproj" Id="fa4a1c6d-6fe3-480a-ad00-6f9ea8d273da" />
+  <Project Path="AgentMesh.Providers.Bedrock/AgentMesh.Providers.Bedrock.csproj" Id="64e053b9-edba-4396-b644-d669ad633b94" />
+  <Project Path="AgentMesh.Providers.Ollama/AgentMesh.Providers.Ollama.csproj" Id="65657e0e-8790-4226-92e2-544c6424756d" />
+  <Project Path="AgentMesh.TestHarness/AgentMesh.TestHarness.csproj" Id="7b825067-4e48-41be-aba5-d38c8f96ea62" />
+</Solution>
